@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-001639-FA82-RomanivDistributiveBezoutElementaryDivisorCharacterization",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2cac9bb2bfb2c379f598e958331e3437bd6cd8c3fcb1b866a2c37f41ade64c35",
+      "source": {
+        "revision": "7d1d43362e84a08cd61e505b05fd3e3449e583d2",
+        "path": "README.md",
+        "sha256": "502f87bb0bcb19ac78eb418d9d9caae6874772138d884ca367c0da22bf5d53f5",
+        "authors": [
+          "Oleh Romaniv"
+        ],
+        "locator": "Section 6(1), printed page 13, the distributive Bézout domain alternative.",
+        "prior_credit": "Romaniv proves the commutative characterization in Theorem 3.1 and observes in Section 6(1) that the idempotent construction works without commutativity."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that, for every noncommutative distributive Bézout domain $R$, $R$ is an elementary divisor domain if and only if every full nonsingular matrix $A\\in M_2(R)$ is nontrivially clear?",
+          "title": "Elementary divisor characterization for noncommutative distributive Bézout domains",
+          "value": "This asks whether a decomposition property of full nonsingular matrices of order two characterizes elementary divisor reduction in all sizes over noncommutative distributive Bézout domains."
+        },
+        "zh": {
+          "statement": "对每个非交换分配 Bézout 整环 $R$，下列充要条件成立吗？$R$ 是初等因子整环，当且仅当每个满且非奇异的矩阵 $A\\in M_2(R)$ 都是非平凡 clear 的。",
+          "title": "非交换分配 Bézout 整环的初等因子刻画",
+          "value": "本题检验非交换分配 Bézout 整环上满且非奇异的二阶矩阵的分解性质，能否刻画任意尺寸矩阵的初等因子约化。"
+        }
+      }
+    }
+  }
 }
