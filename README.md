@@ -19,6 +19,24 @@ A matrix $A\in M_2(R)$ is full if it generates the entire matrix ring as a two-s
 It is nontrivially clear if there exist $H\in M_2(R)$ and $U,V\in\operatorname{GL}_2(R)$ satisfying
 $$A=H+U,\qquad HVH=H,\qquad H\ne0,\qquad H\notin\operatorname{GL}_2(R)$$
 
+## Source attribution
+
+Authors: Oleh Romaniv
+
+Location: Section 6(1), printed page 13, the distributive Bézout domain alternative.
+
+Romaniv proves the commutative characterization in Theorem 3.1 and observes in Section 6(1) that the idempotent construction works without commutativity.
+
+Previous manuscript commit: `7d1d43362e84a08cd61e505b05fd3e3449e583d2`
+
+## 中文题名
+
+非交换分配 Bézout 整环的初等因子刻画
+
+## 中文题面
+
+对每个非交换分配 Bézout 整环 $R$，下列充要条件成立吗？$R$ 是初等因子整环，当且仅当每个满且非奇异的矩阵 $A\in M_2(R)$ 都是非平凡 clear 的。
+
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
 # Lean4Human Proof Workspace
