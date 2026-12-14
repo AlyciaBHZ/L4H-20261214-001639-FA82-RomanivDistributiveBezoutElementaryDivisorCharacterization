@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "2cac9bb2bfb2c379f598e958331e3437bd6cd8c3fcb1b866a2c37f41ade64c35",
-      "source": {
-        "revision": "d281291069a00f59b9b0503696cd924d7010f353",
-        "path": "README.md",
-        "sha256": "9707d65277ba01464c2e6878969ca1a7a7586ad8e122a1c5a2bcfbea12130a98",
-        "authors": [
-          "Oleh Romaniv"
-        ],
-        "locator": "Section 6(1), printed page 13, the distributive Bézout domain alternative.",
-        "prior_credit": "Romaniv proves the commutative characterization in Theorem 3.1 and observes in Section 6(1) that the idempotent construction works without commutativity."
-      },
       "reading": {
         "en": {
           "statement": "Is it true that, for every noncommutative distributive Bézout domain $R$, $R$ is an elementary divisor domain if and only if every full nonsingular matrix $A\\in M_2(R)$ is nontrivially clear?",
@@ -35,7 +23,43 @@
           "title": "非交换分配 Bézout 整环的初等因子刻画",
           "value": "本题检验非交换分配 Bézout 整环上满且非奇异的二阶矩阵的分解性质，能否刻画任意尺寸矩阵的初等因子约化。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Empty rectangular sizes impose no divisibility constraints. The criterion checks all full nonsingular matrices of order two, including the identity. Both zero and invertible matrices are excluded as the unit-regular summand.",
+        "correspondence": {
+          "conclusion": "Elementary divisor reduction in all finite rectangular sizes is equivalent to nontrivial clearness of every full nonsingular two-by-two matrix.",
+          "correspondence": "The Lean target quantifies over the base domain, uses the opposite ring to check right ideals, and places precisely the two matrix conditions on the universal statement within the biconditional.",
+          "definitions": "One-sided finitely generated ideals are principal and the two lattices of one-sided ideals are distributive. Elementary divisors use invertible changes of basis and total divisibility. The matrix notions use the generated ideal, the two kernels and a nontrivial unit-regular summand.",
+          "hypotheses": "The base is an associative ring with nonzero identity and no zero divisors. It contains a noncommuting pair and satisfies Bézoutness and distributivity on each side.",
+          "reviewer": "site-review-PALAFO9Gw8pSs1wO7kuVYemmTWr8r_MTKuVUM36Peoc",
+          "scope": "This source review covers Romaniv’s distributive Bézout domain alternative in question one of Section Six. Each direction of the original characterization is retained.",
+          "source_statement": "Romaniv asks on printed page thirteen whether his commutative elementary divisor characterization extends to the distributive Bézout domain alternative in the noncommutative setting."
+        },
+        "dependencies": "Page one supplies unit regularity. Section Three supplies fullness, nontrivial clearness and the two directions of the commutative theorem. Section Six supplies the distributive extension question.",
+        "domains": "The base domain may be noncommutative and has an identity. Matrix dimensions are natural numbers. The decomposition property is tested at order two over the same base domain.",
+        "evidence": {
+          "audit_sha256": "39687364d0efb1533c098aea502c685d9082a5beb895c6ea9e4d03c1ed530e74",
+          "owner_pull_request": 1,
+          "proposal_sha256": "efa33835b862d84b1016593d26b543e738426d02bdc4669dc01155574241d8b4"
+        },
+        "nonvacuity": "The real quaternion division ring satisfies the ring premises, and its two-by-two identity satisfies fullness and nonsingularity. Rectangular diagonalization imposes concrete invertible matrix witnesses.",
+        "preparer": "site-publication-d281291069a00f59b9b0503696cd924d7010f353",
+        "reviewer": "site-review-PALAFO9Gw8pSs1wO7kuVYemmTWr8r_MTKuVUM36Peoc",
+        "source_sha256": "9707d65277ba01464c2e6878969ca1a7a7586ad8e122a1c5a2bcfbea12130a98",
+        "target_digest": "2cac9bb2bfb2c379f598e958331e3437bd6cd8c3fcb1b866a2c37f41ade64c35"
+      },
+      "source": {
+        "authors": [
+          "Oleh Romaniv"
+        ],
+        "locator": "Section 6(1), printed page 13, the distributive Bézout domain alternative.",
+        "path": "README.md",
+        "prior_credit": "Romaniv proves the commutative characterization in Theorem 3.1 and observes in Section 6(1) that the idempotent construction works without commutativity.",
+        "revision": "d281291069a00f59b9b0503696cd924d7010f353",
+        "sha256": "9707d65277ba01464c2e6878969ca1a7a7586ad8e122a1c5a2bcfbea12130a98"
+      },
+      "state": "ready",
+      "target_digest": "2cac9bb2bfb2c379f598e958331e3437bd6cd8c3fcb1b866a2c37f41ade64c35"
     }
   }
 }
